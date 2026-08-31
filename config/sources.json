@@ -1,0 +1,26 @@
+{
+  "Geopolitik": {
+    "Lokal": "https://www.antaranews.com/rss/nasional.xml",
+    "Internasional": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  "Ekonomi": {
+    "Lokal": "https://www.antaranews.com/rss/ekonomi.xml",
+    "Internasional": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  "Militer": {
+    "Lokal": "https://www.antaranews.com/rss/terkini.xml",
+    "Internasional": "https://www.defensenews.com/arc/outboundfeeds/rss/" 
+  },
+  "Politik": {
+    "Lokal": "https://www.antaranews.com/rss/politik.xml",
+    "Internasional": "http://rss.cnn.com/rss/edition_world.rss"
+  },
+  "Sosial Budaya": {
+    "Lokal": "https://www.antaranews.com/rss/hukum.xml",
+    "Internasional": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  "Life Style": {
+    "Lokal": "https://www.antaranews.com/rss/hiburan.xml",
+    "Internasional": "https://rss.nytimes.com/services/xml/rss/nyt/Style.xml"
+  }
+}
