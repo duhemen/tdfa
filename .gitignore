@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Output Data Dinamis (agar repo tetap bersih)
+data/processed/*
+data/raw/*
+
+# Hasil Generate & Ekspor (CSV, XLSX, PDF)
+assets/*.csv
+assets/*.xlsx
+assets/*.pdf
+
+# Logs
+*.log
